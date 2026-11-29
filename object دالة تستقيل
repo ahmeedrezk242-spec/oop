@@ -1,0 +1,105 @@
+/*#include <iostream>
+using namespace std;
+class school
+{
+private:
+    string name;
+    int mark;
+
+public:
+    school(string n,int m)
+    {
+
+        name=n;
+        mark=m;
+    }
+   void print()
+    {
+        cout<<"name is a : "<<name<<endl;
+        cout<<"mark is a : "<<mark<<endl;
+    }
+
+};
+int main()
+{
+  school ob1("ahmed rezk abdellah",100);
+   school ob2("mohamed rezk abdellah",300);
+  ob1.print();
+  ob2.print();
+    return 0;
+}*/
+//*************************************************
+/*#include <iostream> //*the first solution (mark1+mark2)
+using namespace std;
+class school
+{
+private:
+    string name;
+    int mark;
+
+public:
+    school(string n,int m)
+    {
+
+        name=n;
+        mark=m;
+    }
+   void print()
+    {
+        cout<<"name is a : "<<name<<endl;
+        cout<<"mark is a : "<<mark<<endl;
+    }
+    int getmark()
+    {
+       return mark;
+    }
+
+};
+int main()
+{
+  school ob1("ahmed rezk abdellah",100);
+   school ob2("mohamed rezk abdellah",300);
+  cout<<ob1.getmark() +ob2.getmark();
+    return 0;
+}*/
+//***************************************************
+#include <iostream> //*the second solution (mark1+mark2)
+using namespace std;
+class school
+{
+private:
+    string name;
+    int mark;
+
+public:
+    school(string n,int m)
+    {
+
+        name=n;
+        mark=m;
+    }
+   void print()
+    {
+        cout<<"name is a : "<<name<<endl;
+        cout<<"mark is a : "<<mark<<endl;
+    }
+ /*  void sum(school x,school y)
+   {
+       cout<<x.mark+y.mark<<endl;
+   }*/
+   void sum(school ob1,school ob2)
+   {
+       cout<<ob1.mark+ob2.mark<<endl;
+   }
+
+};
+int main()
+{
+  school ob1("ahmed rezk abdellah",100);
+   school ob2("mohamed rezk abdellah",300);
+   school ob3("mahmoud rezk abdellah",400);
+     ob1.sum(ob1,ob3);
+      ob1.sum(ob1,ob2);
+       ob1.sum(ob2,ob3);
+    return 0;
+}
