@@ -1,0 +1,87 @@
+/*#include <iostream>
+using namespace std;
+void print()
+{
+    cout<<"ahmed rezk"<<endl;
+}
+int main()
+{
+  print();
+    return 0;
+}*/
+//******************************************************
+
+/*#include <iostream>
+using namespace std;
+void print();
+
+int main()
+{
+  print();
+    return 0;
+}
+void print()
+{
+    cout<<"ahmed rezk"<<endl;
+}*/
+
+//************************************************************
+/*#include <iostream>
+using namespace std;
+class cal
+{
+private:
+    int x;
+    int y;
+public:
+    cal()
+    {
+      x=19;
+      y=17;
+    }
+    int sum()
+    {
+        return x+y;
+    }
+
+};
+
+int main()
+{
+  cal ob1;
+  cout<<ob1.sum();
+    return 0;
+}*/
+
+//************************************************
+#include <iostream>
+using namespace std;
+class cal
+{
+private:
+    int x;
+    int y;
+public:
+    cal();
+
+    int sum();
+
+
+};
+cal::cal()
+    {
+      x=19;
+      y=17;
+    }
+    int cal:: sum()
+    {
+        return x+y;
+    }
+
+int main()
+{
+  cal ob1;
+  cout<<ob1.sum();
+    return 0;
+}
+
