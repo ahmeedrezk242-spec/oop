@@ -1,0 +1,63 @@
+//class student
+//string name  int mark
+//parametrized constructor to take the value from the programer
+//friend function called sum with 3 object
+//function called check marks
+//هتطلع اسم صاحب اعلى درجة ودرجتو
+#include <iostream>
+using namespace std;
+class student
+{
+private:
+    string name;
+    int mark;
+public:
+    //constructor
+    student(string n,int m)
+    {
+        name=n;
+        mark=m;
+    }
+    //friend function
+  friend void sum(student ob1,student ob2,student ob3);
+  //checkmarks function
+ void checkmarks(student ob1,student ob2,student ob3)
+
+{
+  if(ob1.mark>ob2.mark&&ob1.mark>ob3.mark)
+  {
+      cout<<ob1.name<<"  congratulation your are the first  "<<ob1.mark<<endl;
+  }
+ else if(ob2.mark>ob1.mark&&ob2.mark>ob3.mark)
+  {
+      cout<<ob1.name<<"  congratulation your are the first  "<<ob1.mark<<endl;
+  }
+ else if(ob3.mark>ob1.mark&&ob3.mark>ob2.mark)
+  {
+      cout<<ob3.name<<"  congratulation your are the first  "<<ob3.mark<<endl;
+  }
+  else
+    {
+    cout<<"all the marks is equal"<<endl;
+
+  }
+}
+};
+void sum(student ob1,student ob2,student ob3)
+{
+    cout<<"the sum of the marks: "<<ob1.mark +ob2.mark+ob3.mark<<endl;
+}
+
+int main()
+{
+
+    student ob1("ahmed",70);
+     student ob2("ali",65);
+      student ob3("nour",60);
+
+      sum(ob1,ob2,ob3);
+     ob1.checkmarks(ob1,ob2,ob3);
+
+
+    return 0;
+}
