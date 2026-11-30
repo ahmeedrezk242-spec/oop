@@ -1,0 +1,93 @@
+// tow class;
+/*#include <iostream>
+using namespace std;
+ class first
+ {
+private:
+    int x;
+public:
+    first(int a)
+    {
+        x =a;
+        cout<<"hi iam constructor in class first "<<endl;
+    }
+
+
+
+
+
+
+} ;
+class second
+ {
+private:
+    int y;
+public:
+    second(int b)
+    {
+        y=b;
+        cout<<"hi iam constructor in class second "<<endl;
+    }
+
+
+
+
+
+
+} ;
+int main()
+{
+      first ob1(12);
+     second ob2(23);
+    return 0;
+}*/
+//**********************************************************
+
+// parametraized constructor inherotance;
+#include <iostream>
+using namespace std;
+ class first
+ {
+private:
+    int x;
+public:
+    first(int a)
+    {
+        x =a;
+        cout<<"hi iam constructor in class first "<<endl;
+    }
+
+
+
+
+
+
+} ;
+class second : public first
+ {
+private:
+    int y;
+public:
+    second(int a,int b):first(a)
+//int aدى عشان هو هيستقبل قيمتين بما انو ورث الاول عشان يقدر يطبع الاتنين ويفرق بينهم
+    {
+
+        y=b;
+        cout<<"hi iam constructor in class second "<<endl;
+    }
+
+
+
+
+
+
+} ;
+int main()
+{
+
+     second ob2(34,23);
+    return 0;
+}
+
+
+
