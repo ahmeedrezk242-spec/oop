@@ -1,0 +1,55 @@
+//  class طريقة كتابة اكتر من 
+#include <iostream>
+using namespace std;
+class person
+{
+
+
+ private:
+     string name;
+     int age;
+     string email;
+ public:
+    void setvalue(string n,int a,string em)
+
+    {
+        name=n;
+        age=a;
+       email=em;
+    }
+    void print()
+    {
+        cout<<name<<"  "<<age<<"  "<<email<<"  "<<endl;
+    }
+
+
+};
+class student
+    {
+    private:
+
+        int grade;
+    public:
+      void setvalue(int g)
+        {
+            grade=g;
+        }
+       void print()
+       {
+           cout<<grade<<endl;
+       }
+    };
+int main()
+{
+
+  person ob1;
+  ob1.setvalue("ahmed",19,"ahmed@.com");
+  ob1.print();
+
+  student x;
+  x.setvalue(200);
+ x.print();
+
+
+    return 0;
+}
