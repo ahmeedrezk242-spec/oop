@@ -1,0 +1,104 @@
+/*#include <iostream>
+using namespace std;
+// tow class
+class person
+{
+
+private:
+    string name;
+public:
+    void setvalue(string n)
+    {
+        name=n;
+    }
+    void print()
+    {
+        cout<<"name is a : "<<name<<endl;
+    }
+
+
+
+} ;
+ class student
+ {
+ private:
+    int grade;
+ public:
+
+    void setgrade(int g)
+    {
+      grade=g;
+    }
+    void display()
+    {
+        cout<<"grade is a = "<<grade<<endl;
+    }
+
+
+
+
+ };
+int main()
+{
+    person ob1;
+    ob1.setvalue("ahmed");
+    ob1.print();
+    student ob2;
+    ob2.setgrade(100);
+    ob2.display();
+   // ob2.setvalue(ahmed);  this is false     الوراثة هتخليها صح
+    return 0;
+}*/
+//***********************************************************
+#include <iostream>
+using namespace std;
+// single inheritance;
+class person
+{
+
+private:
+    string name;
+public:
+    void setvalue(string n)
+    {
+        name=n;
+    }
+    void print()
+    {
+        cout<<"name is a : "<<name<<endl;
+    }
+
+
+
+} ;
+ class student :public person
+ {
+ private:
+    int grade;
+ public:
+
+    void setgrade(int g)
+    {
+      grade=g;
+    }
+    void display()
+    {
+        cout<<"grade is a = "<<grade<<endl;
+    }
+
+
+
+
+ };
+int main()
+{
+    person ob1;
+    ob1.setvalue("ahmed");
+    ob1.print();
+    student ob2;
+    ob2.setgrade(100);
+    ob2.display();
+    ob2.setvalue("ahmed");//          الوراثة خلتها صح
+    ob2.print();//             الوراثة خلتها صح
+    return 0;
+}
