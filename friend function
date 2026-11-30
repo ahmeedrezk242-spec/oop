@@ -1,0 +1,39 @@
+#include <iostream>
+using namespace std;
+class student
+{
+private:
+    int mark;
+public:
+    student(int m)
+    {
+        mark=m;
+    }
+    void print()
+    {
+        cout<<"mark is equal : "<<mark<<endl;
+    }
+   friend void show(student ob1);//friend function
+
+
+
+};
+void show(student ob1)
+{
+  cout<<"mark is equal : "<<ob1.mark<<endl;
+}
+/*void show(student x)  //         ( متغير  عشوائى )
+{
+  cout<<"mark is equal : "<<x.mark<<endl;
+}*/
+int main()
+{
+    student ob1(130);
+    student ob2(140);
+    student ob3(150);
+    ob1.print();
+    show(ob1);
+    show(ob2);
+    show(ob3);
+    return 0;
+}
