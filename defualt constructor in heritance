@@ -1,0 +1,86 @@
+// tow class
+/*#include <iostream>
+using namespace std;
+ class first
+ {
+private:
+    int a;
+public:
+    first()
+    {
+        cout<<"hi iam constructor in class first "<<endl;
+    }
+
+
+
+
+
+
+} ;
+class second
+ {
+private:
+    int a;
+public:
+    second()
+    {
+        cout<<"hi iam constructor in class second "<<endl;
+    }
+
+
+
+
+
+
+} ;
+int main()
+{
+  first ob1;
+  second ob2;
+
+    return 0;
+}*/
+//***********************************************************
+// defualt constructor in heritance;
+#include <iostream>
+using namespace std;
+ class first
+ {
+private:
+    int a;
+public:
+    first()
+    {
+        cout<<"hi iam constructor in class first "<<endl;
+    }
+
+
+
+
+
+
+} ;
+class second :public first
+ {
+private:
+    int a;
+public:
+    second()
+    {
+        cout<<"hi iam constructor in class second "<<endl;
+    }
+
+
+
+
+
+
+} ;
+int main()
+{
+
+  second ob2;
+  // الوراثة هتخلى التاني ينفذ الاول وينفذ نفسةعشان هو ورث الاول
+    return 0;
+}
+
