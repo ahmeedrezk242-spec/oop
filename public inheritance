@@ -50,5 +50,5 @@ int main()
    cout<<z1.x<<endl;
     return 0;
 }
-//
+//private inheritance   الكود التانى دا مش هيشتغل وهنعرف طريقة حلو فى السكشن القادم 
 
