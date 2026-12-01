@@ -1,0 +1,54 @@
+/*#include <iostream>
+using namespace std;
+class first
+{
+public:
+    int x;
+
+
+
+};
+class second:public first
+{
+
+};
+
+int main()
+{
+  first ob1;
+  second z1;
+  ob1.x=12;
+ z1.x=13;
+ cout<<ob1.x<<endl;
+   cout<<z1.x<<endl;
+    return 0;
+}*/
+
+//***********************************************************
+#include <iostream>
+using namespace std;
+class first
+{
+private:
+    int x;
+
+
+
+};
+class second:public first
+{
+
+};
+
+int main()
+{
+  first ob1;
+  second z1;
+  ob1.x=12; // هنا مينفعش نستخدم ال اكس عشان هيا خاصة لاكنها ورثت للخلاص الثانى بس خكاصة برضو
+ z1.x=13;//مينفعش استخدم الاكس لانها خاصة لانها ورثت خكاصة 
+ cout<<ob1.x<<endl;
+   cout<<z1.x<<endl;
+    return 0;
+}
+//
+
