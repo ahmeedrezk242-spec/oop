@@ -1,0 +1,59 @@
+//public inheritance
+/*#include <iostream>
+using namespace std;
+class first
+{
+private:
+    int x=12;
+public:
+    void print()
+
+ {
+    cout<<"x = "<<x<<endl;
+    }
+
+
+};
+class second:public first
+{
+
+};
+
+int main()
+{
+    first ob1;
+    second z1;
+   ob1.print();
+   z1.print();
+    return 0;
+}*/
+//**************************************************************
+#include <iostream>
+using namespace std;
+class first
+{
+private:
+    int x=12;
+public:
+    void print()
+
+ {
+    cout<<"x = "<<x<<endl;
+    }
+
+
+};
+class second:private first
+{
+
+};
+
+int main()
+{
+    first ob1;
+    second z1;
+   ob1.print();//public دى تشتغل عشان الدالة جو ال كلاس بتاعها
+  // z1.print();//private دى متشتغلش عشان هى جوا ال الكلاس التانى تدخا ك
+    return 0;
+}
+
