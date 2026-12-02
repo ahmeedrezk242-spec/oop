@@ -1,0 +1,96 @@
+/*#include <iostream>
+using namespace std;
+class first
+{
+private:
+    int x=12;
+public:
+    int y=10;
+
+protected:
+    int z=1;
+public:
+
+    void print()
+
+ {
+     cout<<"y = "<<y<<endl;
+    cout<<"x = "<<x<<endl;
+    cout<<"z = "<<z<<endl;
+    }
+
+
+};
+class second:public first
+{
+
+};
+
+int main()
+{
+  first ob1;
+  ob1.y=16;
+   //ob1.x=15; //مقدرش اعدل فيها عشان برايفت
+    //ob1.z=14;مقدرش اعدل فيها عشان بروتيكتيد
+  ob1.print();//لغاية هنا ال برونيكتيد زيها وى ال برايفت*
+    return 0;
+}*/
+//*************************************************************
+
+
+#include <iostream>
+using namespace std;
+class first
+{
+private:
+    int x=12;
+public:
+    int y=10;
+
+protected:
+    int z=1;
+public:
+
+    void print()
+
+ {
+     cout<<"y = "<<y<<endl;
+    cout<<"x = "<<x<<endl;
+    cout<<"z = "<<z<<endl;
+    }
+
+
+};
+class second:public first
+{
+public:
+    void disblay()//الميزة بتاعت بروتيكتيد انها تتورث للكلاس عادى ويمكن التعديل عليها كمان فى الكلاس الجديد عكس ال برايفت
+    {
+        int z=123;
+     cout<<"z hn protected = "<<z<<endl;
+
+
+    }
+
+   /* void getprivate()//مش هتشتغل ومقدرش اعدل فى قيمة اكس لانها برايفت
+    {
+     cout<<"x hn protected = "<<x<<endl;
+
+
+    }*/
+
+
+
+
+
+};
+
+
+int main()
+{
+  second ob1;
+  ob1.disblay();
+  //ob1.getprivate();// مف هتشتفل عشان برايشت
+
+    return 0;
+}
