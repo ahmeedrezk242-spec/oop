@@ -1,0 +1,55 @@
+#include <iostream>
+
+using namespace std;
+class first
+{
+private:
+    int x=212;
+public:
+    int y=412;
+protected:
+    int z=612;
+public:
+    void display()
+    {
+        cout<<"hellow in class first"<<endl;
+    }
+
+};
+class second:protected first
+{
+public:
+
+   // void printx()//private  (private مقدرش استدعيها )
+   // {
+      //  cout<<"x = "<<x<<endl;
+   // }
+
+
+    void printy()//protected ( protected اقدر استخدمها عشان يقيت )
+    // protected  اقدر اسنخدمها داخل الكلاس الثانى واعدل عليها كمان عشان
+    {
+        int y=4345355;
+        cout<<"y = "<<y<<endl;
+    }
+
+
+    void printz()//public to protected  ( protected اقدر استخدمها عشان يقيت )
+     // protected  اقدر اسنخدمها داخل الكلاس الثانى واعدل عليها كمان عشان
+    {
+         int z=12334;
+        cout<<"z = "<<z<<endl;
+    }
+
+
+};
+int main()
+{
+ second ob1;
+// ob1.y=123;//مقدرش اعدل عليها داخل الكلاس عشان يقيت بروتيكتيد
+// ob1.display(); مش فاهم دى لية مش شغالة
+ //ob1.printx();
+ ob1.printz();
+ ob1.printy();
+    return 0;
+}
