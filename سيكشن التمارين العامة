@@ -1,0 +1,57 @@
+//example 1
+//write an oop complete program to represent a car,the class constructor
+//will set the values to all its data members , then create member function
+// outside the class to dis play the car price , then create afriend
+//function to increase the car price by 1000.
+#include <iostream>
+using namespace std;
+class car
+{
+private:
+    string prand;
+    int model;
+    int price;
+public:
+    car(string p,int m,int pr)
+    {
+        prand=p;
+        model=m;
+        price=pr;
+    }
+
+    void display();
+    friend void increase(car ob);
+
+
+
+
+};
+void car::display()
+{
+
+    cout<<"price of car is a  : "<<price<<endl;
+}
+void increase(car ob)//friend function//او اى متغي عادى  ob اكتب
+{
+        cout<<"the old price = "<<ob.price<<endl;
+        ob.price+=1000; //ob.price=ob.price+1000;  هى هى عادلى خالص
+        cout<<"the new price = "<<ob.price<<endl;
+
+}
+int main()
+{
+    car ob1("BMW",2026,5000);
+    ob1.display();
+   increase(ob1);// لازم استقبل اوبجيكت من الكلاس فيها
+    return 0;
+}
+
+
+//********************************************************************************************************************************************************
+//********************************************************************************************************************************************************
+//********************************************************************************************************************************************************
+//********************************************************************************************************************************************************
+//********************************************************************************************************************************************************
+//********************************************************************************************************************************************************
+
+
