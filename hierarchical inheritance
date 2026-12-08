@@ -1,0 +1,82 @@
+//hierarchical inheritance
+#include <iostream>
+using namespace std;
+class person
+{
+private:
+    string name;
+    int age;
+public:
+    person(string n,int a)
+    {
+        name=n;
+        age=a;
+    }
+    void print()
+    {
+        cout<<"name is a : "<<name<<endl;
+         cout<<"age is a : "<<age<<endl;
+    }
+
+
+
+
+
+
+
+
+
+};
+class student:public person
+{
+private:
+    int grade;
+public:
+    student(string n,int a,int g):person(n,a)
+    {
+        grade=g;
+    }
+
+    void print()
+    {
+        person::print();//ضرورى جدا حتى يتمكن من طباعة الاسم والعمر
+        cout<<"drad is a = "<<grade<<endl;
+    }
+
+
+
+
+
+
+};
+class employee:public person
+{
+private:
+    int id;
+    int salary;
+public:
+    employee(string n,int a,int i,int s):person(n,a)
+    {
+        id=i;
+        salary=s;
+    }
+    void print()
+    {
+        person::print();//ضرورى جدا حتى يتمكن من طباعة الاسم والعمر
+        cout<<"id is a : "<<id<<endl;
+        cout<<"salary is a : "<<salary<<endl;
+    }
+
+};
+int main()
+{
+
+student ob1("ahmed",19,400);
+ob1.print();
+cout<<"---------------------------------------------/n";
+employee ob2("ahmed",20,1223334,50000);
+ob2.print();
+
+    return 0;
+}
+
