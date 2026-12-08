@@ -1,0 +1,33 @@
+//friend function part 2
+#include <iostream>
+using namespace std;
+class stu
+{
+private:
+    int mark;
+public:
+    stu(int m)
+    {
+        mark=m;
+    }
+    void print()
+    {
+        cout<<"mark is a = "<<mark<<endl;
+    }
+    friend void show(stu ob1);//لازم اعرف اوبجيكت داخل الدالة الصديقة
+
+};
+void show(stu ob1)//تتكنب كدالة عادية مش زى كتابة دوال ال الكلاس بطريقة معينة
+{
+    cout<<"mark is a = "<<ob1.mark<<endl;//لازم عشان اعرف استخدم مارك بما انها برايفت استدعيها ب اوبجيكت اللى كاتبة فى قوص الدالة الصديقة
+}
+int main()
+{
+    stu ob1(150);
+    ob1.print();
+    show(450);// يتم استدعائها كدالة عادية ولا تسبق ب اوبجيكت مثل دوال الكلاس
+    return 0;
+}
+
+
+
