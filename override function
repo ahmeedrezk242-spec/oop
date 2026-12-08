@@ -1,0 +1,83 @@
+#include <iostream>
+using namespace std;
+//override function
+class A
+{
+private:
+    string name;
+    int age;
+public:
+    A(string n,int a)
+    {
+     name=n;
+     age=a;
+    }
+    void print()
+    {
+        cout<<"name is a : "<<name<<endl;
+         cout<<"age is a : "<<age<<endl;
+    }
+};
+class B
+{
+private:
+    string email;
+public:
+    B(string em)
+    {
+        email=em;
+    }
+
+void print()
+{
+    cout<<"email is a : "<<email<<endl;
+}
+
+
+
+
+
+
+
+};
+class C:public A,public B
+{
+
+private:
+    int gradefinal;
+public:
+    C(string n,int a,string em,int gf):A(n,a),B(em)
+    {
+        gradefinal=gf;
+    }
+
+    void print()
+    {
+        A::print();
+        B::print();
+        cout<<"grade final is equal : "<<gradefinal<<endl;
+    }
+
+
+
+
+
+
+
+
+
+};
+int main()
+{
+ C ob1("ahmed",123,"gmail.com",123445);
+ //ob1.print();//كدا مش هتطلع غير قيم الكلاس الاخير بس ودا غلط انا عاوزهم كلهم
+//ob1.print1();//دا حل عن طريق كتابة ال 3 دوال كل واحدة وحدها بس دا حل مش مناسي لى عاوز دالة واحدة تطبع كل القيم يتبع فى الجزء الثانى
+//ob1.print2();
+ob1.print();//الحل اعمل دالة فى الكلاس الثالث واستدعى بداخلها دوال الاول والثانى وبس
+  // لو عاوز استدعى دالة واحدة منهم استدعيها باسم الكلاس بتاعها
+  cout<<"-------------------------------------------------"<<endl;
+  ob1.A::print();
+  ob1.B::print();
+  ob1.C::print();
+    return 0;
+}
