@@ -1,0 +1,53 @@
+EXAMPLE 1
+
+
+#include<iostream>
+using namespace std;
+class student
+{
+private:
+    string name;
+    int age;
+    double grade;
+public:
+    student(string n,int a,int g)
+    {
+        name=n;
+        age=a;
+        grade=g;
+    }
+    void display()
+    {
+        cout<<"name is a : "<<name<<endl;
+        cout<<"age is a : "<<age<<endl;
+        cout<<"grade is a : "<<grade<<endl;
+    }
+
+} ;
+class gradestudent:public student
+{
+private:
+    string researchtopic;
+public:
+    gradestudent(string n,int a,int g,string r):student(n,a,g)
+    {
+        researchtopic=r;
+    }
+    void display()
+
+    {
+        student::display();
+       cout<<"research topic :  "<<researchtopic<<endl;
+    }
+
+};
+int main()
+{
+
+gradestudent ob1("name",20,150,"gmail.com");
+
+ob1.display();
+
+    return 0;
+}
+////////////////////////////////////////
