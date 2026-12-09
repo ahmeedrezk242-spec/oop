@@ -55,3 +55,63 @@ int main()
 //********************************************************************************************************************************************************
 
 
+//write an oop compelete program to represent 3 workers.
+//the class constructor will set the value of salary
+//and name for each worker then calculate the average
+//of salaries for all workers using friend function
+#include<iostream>
+using namespace std;
+class workers
+{
+private:
+    int salary;
+    string name;
+public:
+    workers()
+
+    {
+        cout<<"enter to name "<<endl;
+       cin>>name;
+               cout<<"enter to salary "<<endl;
+
+       cin>>salary;
+    }
+    void print()
+    {
+        cout<<"name is a :"<<name<<endl;
+                cout<<"salary is a :"<<salary<<endl;
+
+    }
+    friend void average(workers ob1,workers ob2,workers ob3);
+
+
+
+
+
+
+};
+void average(workers ob1,workers ob2,workers ob3)
+{
+    int aver=(ob1.salary+ob2.salary+ob3.salary)/3;
+    cout<<"average salary =" <<aver<<endl;
+}
+
+
+int main()
+{
+workers ob1;
+workers ob2;
+workers ob3;
+average(ob1,ob2,ob3);
+//ob1.print();
+//ob2.print();
+//ob1.print();
+
+    return 0;
+}
+//********************************************************************************************************************************************************
+//********************************************************************************************************************************************************
+//********************************************************************************************************************************************************
+//********************************************************************************************************************************************************
+//********************************************************************************************************************************************************
+//********************************************************************************************************************************************************
