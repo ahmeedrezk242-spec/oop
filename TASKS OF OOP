@@ -50,4 +50,67 @@ ob1.display();
 
     return 0;
 }
-////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+EXAMPLE 2
+#include<iostream>
+using namespace std;
+class Video{
+private:
+ string title;
+ int duration;
+ int viwes;
+public:
+Video(string t,int d,int v)
+{
+title=t;
+duration=d;
+viwes=v;
+
+}
+void display()
+{
+ cout<<"your title is "<<title<<endl;
+ cout<<"your duration is "<<duration<<endl;
+  cout<<"your views is "<<viwes<<endl;
+
+
+}
+
+
+void watchvideo()
+{
+viwes++;
+
+}
+
+
+};
+class Shortvideo:public Video{
+private:
+string platform;
+public:
+Shortvideo(string t,int d,int v ,string p):Video(t,d,v)
+{
+    platform=p;
+}
+
+void display()
+{
+ Video::display();
+    cout<<"the platform is "<<platform<<endl;
+}
+
+
+
+
+};
+int main()
+{
+Shortvideo ob1("sky sport",50,1000,"win win");
+ob1.watchvideo();
+ob1.watchvideo();
+ob1.display();
+
+    return 0;
+}
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////
