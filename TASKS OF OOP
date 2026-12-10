@@ -1,4 +1,6 @@
-EXAMPLE 1
+//احمد رزق عبداللاه اسماعيل
+
+//EXAMPLE 1
 
 
 #include<iostream>
@@ -261,3 +263,86 @@ int main()
 }
 
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//example 5
+
+#include <iostream>
+using namespace std;
+
+class Rectangle
+{
+private:
+    double length;
+    double width;
+
+public:
+    // مُنشئ لضبط الطول والعرض
+    Rectangle(double l, double w)
+    {
+        length = l;
+        width = w;
+    }
+
+    // حساب المساحة
+    double calculateArea() const
+    {
+        return length * width;
+    }
+
+    // تحميل + لجمع الطول والعرض
+    Rectangle operator+(const Rectangle& other) const
+    {
+        return Rectangle(length + other.length,
+                         width + other.width);
+    }
+
+    // تحميل == لمقارنة المساحتين
+    bool operator==(const Rectangle& other) const
+    {
+        return calculateArea() == other.calculateArea();
+    }
+
+    // عرض الأبعاد والمساحة
+    void display() const
+    {
+        cout << "Length: " << length << endl;
+        cout << "Width: " << width << endl;
+        cout << "Area: " << calculateArea() << endl;
+    }
+};
+
+int main()
+{
+    // إنشاء ثلاثة كائنات
+    Rectangle rectangle1(4, 5);
+    Rectangle rectangle2(2, 3);
+    Rectangle rectangle3(6, 8);
+
+    cout << "Rectangle 1:" << endl;
+    rectangle1.display();
+
+    cout << "\nRectangle 2:" << endl;
+    rectangle2.display();
+
+    // اختبار معامل +
+    Rectangle rectangleSum = rectangle1 + rectangle2;
+
+    cout << "\nResult of rectangle1 + rectangle2:" << endl;
+    rectangleSum.display();
+
+    // اختبار معامل ==
+    cout << "\nComparing rectangle1 and rectangle2:" << endl;
+    if (rectangle1 == rectangle2)
+        cout << "The two rectangles have equal areas." << endl;
+    else
+        cout << "The two rectangles do not have equal areas." << endl;
+
+    cout << "\nComparing rectangle1 and rectangle3:" << endl;
+    if (rectangle1 == rectangle3)
+        cout << "The two rectangles have equal areas." << endl;
+    else
+        cout << "The two rectangles do not have equal areas." << endl;
+
+    return 0;
+}
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
