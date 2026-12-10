@@ -185,4 +185,79 @@ int main()
   ob2.display();
     return 0;
 }
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//example 4
 
+#include <iostream>
+using namespace std;
+
+class BankAccount
+{
+private:
+    double balance;
+
+public:
+    // مُنشئ لضبط الرصيد
+    BankAccount(double initialBalance)
+    {
+        balance = initialBalance;
+    }
+
+    // تحميل + لإيداع مبلغ
+    BankAccount& operator+(double amount)
+    {
+        if (amount > 0)
+        {
+            balance += amount;
+        }
+        else
+        {
+            cout << "Deposit amount must be positive." << endl;
+        }
+
+        return *this;
+    }
+
+    // تحميل - لسحب مبلغ
+    BankAccount& operator-(double amount)
+    {
+        if (amount > 0 && amount <= balance)
+        {
+            balance -= amount;
+        }
+        else
+        {
+            cout << "Invalid withdrawal amount." << endl;
+        }
+
+        return *this;
+    }
+
+    // عرض الرصيد
+    void display() const
+    {
+        cout << "Current balance: " << balance << endl;
+    }
+};
+
+int main()
+{
+    BankAccount account(1000);
+
+    account.display();
+
+    account + 500;  // إيداع
+    account.display();
+
+    account - 200;  // سحب
+    account.display();
+
+    account + (-50); // مرفوض لأن المبلغ غير موجب
+    account - 2000;  // مرفوض لأن المبلغ أكبر من الرصيد
+
+    account.display();
+
+    return 0;
+}
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
