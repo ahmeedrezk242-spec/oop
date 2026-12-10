@@ -114,3 +114,75 @@ ob1.display();
     return 0;
 }
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//exampl 3
+#include <iostream>
+
+using namespace std;
+class product
+{
+private:
+    string name;
+    double price;
+public:
+    product(string n,double p)
+    {
+        name=n;
+        price=p;
+    }
+    void display()
+    {
+        cout<<"name is product : "<<name<<endl;
+        cout<<"price is product : "<<price<<endl;
+    }
+    double getprice()
+    {
+        return price;
+    }
+
+
+
+
+
+
+
+};
+class onlineproduct:public product
+{
+
+ private:
+     double shippingcost;
+     double discountprecentage;
+ public:
+     onlineproduct(string n,double p,double sh,double di):product(n,p)
+     {
+         shippingcost=sh;
+         discountprecentage=di;
+     }
+  double calculatefinalprice()
+    {
+        double p=getprice();
+      return p-(p*discountprecentage/100)+shippingcost;
+  }
+   void display()
+   {
+       product::display();
+       cout<<"shippingcost is product : "<<shippingcost<<endl;
+       cout<<"discountprecentage is product : "<<discountprecentage<<endl;
+      cout<<"final price = "<<calculatefinalprice()<<endl;
+      cout<<"---------------------------------------------"<<endl;
+   }
+
+
+
+
+};
+int main()
+{
+  onlineproduct ob1("fotball",1000,50,20);
+  onlineproduct ob2("cora",2000,50,20);
+
+  ob1.display();
+  ob2.display();
+    return 0;
+}
+
