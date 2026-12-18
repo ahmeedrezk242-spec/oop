@@ -1,0 +1,41 @@
+//الجزء الاول هعمل كلاس غية بينات طالب واستدعية خمس مرات
+#include <iostream>
+using namespace std;
+class student
+{
+private:
+    string name="unknown";
+    int age=0;
+    int mark=0;
+public:
+    void setvalue()
+    {
+        cout<<"GIVE ME YOUR  INFORMATION PLEASE !"<<endl;
+        cout<<"entr your name:";
+        cin>>name;
+        cout<<"entr your age:";
+        cin>>age;
+        cout<<"entr your mark:";
+        cin>>mark;
+
+    }
+};
+int main()
+{
+    student ob1;
+    student ob2;
+    student ob3;
+    student ob4;
+    student ob5;
+    ob1.setvalue();
+    ob2.setvalue();
+    ob3.setvalue();
+    ob4.setvalue();
+    ob5.setvalue();
+
+
+    return 0;
+}
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//فى الجزء دا هستخدم ال ارراى عشان اكتب مثلا 100 اوبجيكت بدل مكتبهم فى 100 سطر هكتبهم بطريقة بسيطة 
