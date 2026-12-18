@@ -188,3 +188,69 @@ add(ob1,ob2);
 //********************************************************************************************************************************************************
 //********************************************************************************************************************************************************
 //******************************************************************************************************************************************
+
+//example 4:-
+//write acompelete program to represent the rectangle class define tow
+//data members with constructor overloading add amember function outside
+//the class for printing ,define 2 rectangle object ,use friend function
+//to find the biggest rectangle area;
+#include <iostream>
+using namespace std;
+class rectangle
+{
+private:
+   int x;
+   int y;
+   public:
+    rectangle()//working in cin
+    {
+        cout<<"the rectangle"<<endl;
+        cout<<"enter to x :";
+        cin>>x;
+        cout<<"enter to y :";
+        cin>>y;
+    }
+    rectangle(int x,int y)//working in programing
+    {
+        x=x;
+        y=y;
+    }
+    void printing();
+    friend void biggestarea(rectangle ob1,rectangle ob2);
+   int area()
+   {
+       return x*y;
+   }
+};
+ void rectangle:: printing()
+ {
+
+     cout<<"the area of rectangle  "<<area()<<endl;
+ }
+void biggestarea(rectangle ob1,rectangle ob2)
+{
+    if(ob1.area()>ob2.area())
+    {
+        cout<<" the firs rectangle of the bigger = "<<ob1.area();
+    }
+    else
+    {
+        cout<<" the second rectangle of the bigger = "<<ob2.area();
+    }
+}
+int main()
+{
+ rectangle ob1;
+ rectangle ob2;
+ ob1.printing();
+ ob2.printing();
+ biggestarea(ob1,ob2);
+    return 0;
+}
+//********************************************************************************************************************************************************
+//********************************************************************************************************************************************************
+//********************************************************************************************************************************************************
+//********************************************************************************************************************************************************
+//********************************************************************************************************************************************************
+//******************************************************************************************************************************************
+
