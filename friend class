@@ -1,0 +1,53 @@
+#include <iostream>
+using namespace std;
+//friend class
+class student1
+{
+private:
+    int mark1=0;
+    string name="un known";
+public:
+    student1(string n, int m)
+    {
+        name=n;
+        mark1=m;
+    }
+    void print()
+    {
+        cout<<"your name is :"<<name<<endl;
+        cout<<"your mark1 is :"<<mark1<<endl;
+    }
+    friend class student2;//friend class
+
+};
+class student2
+{
+private:
+    int mark2=0;
+    string name="un known";
+public:
+    student2(string n)
+    {
+        name=n;
+   }
+    void print()
+    {
+        cout<<"your name is "<<name<<endl;
+        cout<<"your mark2 is "<<mark2<<endl;
+    }
+    void setmark(student1 ob)//تستقبل اوبجيكت من الكلاس الول لتاخد درجة الكلاس الاول واعمل نفس الكلام لو عاوز اخد اى عنصر غير الدرجة
+       {
+           
+        mark2=ob.mark1;//mark2=mark1 اذن
+
+       }
+};
+int main()
+{
+ student1 ob1("ahmed",100);
+ student2 ob2("ali");
+ ob2.setmark(ob1);
+ //ob1.print();
+ ob2.print();
+    return 0;
+}
