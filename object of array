@@ -115,3 +115,42 @@ int main()
  }
     return 0;
 }
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//example 7:-
+//write acompelete program to represent 5 student the class constructor will set
+//values to all data members for each student the calculate the average grade
+// for all student using friend function
+#include <iostream>
+using namespace std;
+const int x =10 ;
+
+class student
+{
+private:
+    int mark=0;
+public:
+    student()
+    {
+        cout<<"enter to mark :";
+        cin>>mark;
+    }
+    friend void average(student ob[x]);
+};
+void average(student ob[x])
+{
+    int sum=0;
+    for(int i=0;i<x;i++)
+    {
+
+        sum+=ob[i].mark;
+    }
+    cout<<"average of mark = "<<(float)sum/x<<endl;
+}
+int main()
+{
+ student ob[x];
+ average(ob);//من غير علامة المصفوفة
+    return 0;
+}
