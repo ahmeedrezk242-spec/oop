@@ -39,3 +39,79 @@ int main()
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 //فى الجزء دا هستخدم ال ارراى عشان اكتب مثلا 100 اوبجيكت بدل مكتبهم فى 100 سطر هكتبهم بطريقة بسيطة 
+
+//array of object;
+#include <iostream>
+using namespace std;
+class student
+{
+private:
+    string name="unknown";
+    int age=0;
+    int mark=0;
+public:
+    void setvalue()
+    {
+        cout<<"GIVE ME YOUR  INFORMATION PLEASE !"<<endl;
+        cout<<"entr your name:";
+        cin>>name;
+        cout<<"entr your age:";
+        cin>>age;
+        cout<<"entr your mark:";
+        cin>>mark;
+
+    }
+};
+int main()
+{
+    student ob[100];//ob0,ob1,ob3,........,ob99 معناها
+    //عشان ال ارراى بتبدا العد من صفر
+
+   ob[0].setvalue();//بس هل دا منطق انى اكتب الدالة 100 مرة مثلا
+   ob[1].setvalue();
+   ob[2].setvalue();
+   ob[3].setvalue();
+   ob[4].setvalue();
+   ob[6].setvalue();
+   ob[6].setvalue();
+   ob[7].setvalue();
+   ob[8].setvalue();
+    return 0;
+}
+/////////////////////////////////////////////////////////////////////////////////
+//نفس الكلام بس عاوز اجمع حل لانى مكتبش الدالة 100 مرة
+
+//array of object;
+#include <iostream>
+using namespace std;
+class student
+{
+private:
+    string name="unknown";
+    int age=0;
+    int mark=0;
+public:
+    void setvalue()
+    {
+        cout<<"GIVE ME YOUR  INFORMATION PLEASE !"<<endl;
+        cout<<"entr your name:";
+        cin>>name;
+        cout<<"entr your age:";
+        cin>>age;
+        cout<<"entr your mark:";
+        cin>>mark;
+
+    }
+};
+int main()
+{
+    student ob[100];//ob0,ob1,ob3,........,ob99 معناها
+    //عشان ال ارراى بتبدا العد من صفر
+ for(int i=0;i<100;i++)
+ {
+
+
+   ob[i].setvalue();//ob0,1,2,...,99
+ }
+    return 0;
+}
