@@ -253,4 +253,69 @@ int main()
 //********************************************************************************************************************************************************
 //********************************************************************************************************************************************************
 //******************************************************************************************************************************************
+//exampele 6:-
+//دا نفس المثال الرابع بس عاوز كتت ميطلب منك بينات مسنطيل يقولك قبلهم دول بينات الاول
+//مثلا وفى التانى يقولك دا بينات الثانى وفى الثالث يقولك  اكتب بينات الثالث وهكذا
+//write acompelete program to represent the rectangle class define tow
+//data members with constructor overloading add amember function outside
+//the class for printing ,define 2 rectangle object ,use friend function
+//to find the biggest rectangle area;
+#include <iostream>
+using namespace std;
+ static int counter=1;//static عشان تحفظ اخر قيمة للمتغير مع العلم بدونها شغال عادى برضو
+class rectangle
+{
+private:
+   int x=0;
+   int y=0;
+   public:
+    rectangle()//working in cin
+    {
+          cout<<"this rectangle num "<<counter<<endl;
+        cout<<"enter to x :";
+        cin>>x;
+        cout<<"enter to y :";
+        cin>>y;
+        counter++;
+    }
+    rectangle(int x,int y)//working in programing
+    {
+        x=x;
+        y=y;
+    }
+    void printing();
+    friend void biggestarea(rectangle ob1,rectangle ob2);
+   int area()
+   {
+       return x*y;
+   }
+};
+ void rectangle:: printing()
+ {
+
+     cout<<"the area of rectangle  "<<area()<<endl;
+ }
+void biggestarea(rectangle ob1,rectangle ob2)
+{
+    if(ob1.area()>ob2.area())
+    {
+        cout<<" the firs rectangle of the bigger = "<<ob1.area();
+    }
+    else
+    {
+        cout<<" the second rectangle of the bigger = "<<ob2.area();
+    }
+}
+int main()
+{
+ rectangle ob1;
+ rectangle ob2;
+ rectangle ob3;
+ rectangle ob4;
+ rectangle ob5;
+ ob1.printing();
+ ob2.printing();
+ biggestarea(ob1,ob2);
+    return 0;
+}
 
