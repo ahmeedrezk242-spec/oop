@@ -1,0 +1,85 @@
+/*// مقدمة فى اخر فديو
+// بطريقة مبسطة اكتر compere سؤال بيطرح مشكلة وهو هل اقدر اخلى دالة
+//how to compare values with to obgects;
+#include <iostream>
+using namespace std;
+class dontworry
+{
+private:
+    int x=0;
+
+
+
+public:
+    void getvalue()
+    {
+        cout<<"enter to x ";
+        cin>>x;
+    }
+    void compare(dontworry ob1,dontworry ob2)
+    {
+        if(ob1.x==ob2.x)
+        {
+            cout<<ob1.x<<"="<<ob2.x<<endl;
+
+        }
+        else
+            {
+
+            cout<<ob1.x<<"!="<<ob2.x<<endl;
+
+            }
+    }
+};
+
+int main()
+{
+    dontworry ob1;
+    dontworry ob2;
+    ob1.getvalue();
+     ob2.getvalue();
+     ob1.compare(ob1,ob2);
+
+    return 0;
+}*/
+//////////////////////////////////////////////////////////////
+//حل مشكلة الجزء السابق
+//نتفق انو دا مش افضل حل ولسلى فى حل افضل هنعرفة فى الاجزاء القادمة
+#include <iostream>
+using namespace std;
+class dontworry
+{
+private:
+    int x=0;
+public:
+    void getvalues()
+    {
+        cout<<"enter to x ";
+        cin>>x;
+    }
+    void compare(dontworry ob2)
+    {
+        if(x==ob2.x)
+        {
+            cout<<x<<"="<<ob2.x<<endl;
+        }
+        else
+        {
+            cout<<x<<"!="<<ob2.x<<endl;
+        }
+    }
+};
+int main()
+{
+dontworry ob1;
+dontworry ob2;
+ob1.getvalues();
+ob2.getvalues();
+ob1.compare(ob2);//المقارنة هتكون بين قيمة الاوبجيكت اللى استدعى الدالة مع اللى جوا القوس ودى فكرة الاختلاف بين كل حل فى الاتنين اللى فاتو
+//ob1 == ob2; //دا الحل الامثل اللى هو عاوز يوصلو انو يقارن 2 اوبجيكت مع بعض
+// او يجمع او يطرح 2 اويجيكت من بعض لان دا ممنوع  مع الاوبجيكت يعنى مينفعش اجمع 2 اوبجيكت زى م بجمع متغيرين
+// ودا اللى هنعرف نعملو ازاى فى الاجزاء القادمة
+  return 0;
+
+}
+/////////////////////////////////////////////////////////////
