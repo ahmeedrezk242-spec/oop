@@ -83,3 +83,40 @@ ob1.compare(ob2);//المقارنة هتكون بين قيمة الاوبجيك�
 
 }
 /////////////////////////////////////////////////////////////
+//operator
+#include <iostream>
+using namespace std;
+class dontworry
+{
+private:
+    int x=0;
+public:
+    void getvalues()
+    {
+        cout<<"enter to x ";
+        cin>>x;
+    }
+    void operator == (dontworry ob2)
+    // == دى طريقة حل مشكلة الجزء اللى فات انى اعرف
+    // هنفهم اكتر فى الاجزاء القادمة  
+    {
+        if(x==ob2.x)
+        {
+            cout<<x<<"="<<ob2.x<<endl;
+        }
+        else
+        {
+            cout<<x<<"!="<<ob2.x<<endl;
+        }
+    }
+};
+int main()
+{
+dontworry ob1;
+dontworry ob2;
+ob1.getvalues();
+ob2.getvalues();
+ ob1 == ob2;
+  return 0;
+
+}
