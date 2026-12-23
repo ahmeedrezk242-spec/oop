@@ -1,0 +1,103 @@
+//example 1:-
+//class sum
+//int x;
+//ob1,ob2
+//ob1+ob2
+//with three methods ثلاث طرق مختلفة
+//////////////////////////////////////////////////////
+//the first method :-  الطريقة الاولى
+/*#include<iostream>
+using namespace std;
+class sum
+{
+private:
+    int x=0;
+public:
+    sum()
+    {
+        cout<<"enter to x : ";
+        cin>>x;
+    }
+
+
+    void sumvalue(sum ob1,sum ob2)
+    {
+        cout<<ob1.x+ob2.x;
+    }
+
+};
+int main()
+{
+ sum ob1;
+ sum ob2;
+ ob1.sumvalue(ob1,ob2);
+
+    return 0;
+
+}*/
+////////////////////////////////////////////////////////////////
+// the second method
+/*#include<iostream>
+using namespace std;
+class sum
+{
+private:
+    int x=0;
+public:
+    sum()
+    {
+        cout<<"enter to x : ";
+        cin>>x;
+    }
+
+
+    void sumvalue(sum ob)
+    {
+        cout<<x+ob.x;
+        // x تعبر عن اكس الخاصة ب الاوبجيكت اللى هيستدعى الدالة
+        //ob2.x   تعبر اكس عن الخاصة ب الاوبجيكت اللى هيتم استدعاؤة داخل قوس الدالة تحت
+    }
+
+};
+int main()
+{
+ sum v1;
+ sum v2;
+ v1.sumvalue(v2);
+
+    return 0;
+
+}*/
+//////////////////////////////////////////////////////////////
+//the third method :-
+#include<iostream>
+using namespace std;
+class sum
+{
+private:
+    int x=0;
+public:
+    sum()
+    {
+        cout<<"enter to x : ";
+        cin>>x;
+    }
+
+
+    void operator +(sum ob)// + وظيفتها تستقبل اوبجيكت بغض النظر عن اسمو
+    {
+        cout<<x+ob.x<<endl;
+        // + بتاعت الاوبجيكت اللى هيتكتب قبل
+        // ob2.x   + يتاعت الابجيكت  اللى بعد علامة
+    }
+
+};
+int main()
+{
+ sum a1;
+ sum a2;
+  a1+a2;
+
+    return 0;
+
+}
