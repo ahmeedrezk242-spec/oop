@@ -1,0 +1,74 @@
+/*//العمليات الحسابية
+#include<iostream>
+using namespace std;
+
+int main()
+{
+   int x=3,y=4,z=5,c=3;
+   x*=2;
+   // x=x*2 ; //6        معناها
+   cout<<x<<endl;
+   y+=3;
+   // y=y+3  ;  //7    معناها
+   cout<<y<<endl;
+   z%=10;
+   //z=z%10;   //5     معناها
+   cout<<z<<endl;
+   c/=3;
+   //c= c/3;   //1      معناها
+   cout<<c<<endl;
+}*/
+//////////////////////////////////////////////////////
+//////////////////////////////////////////////////////
+//((+= ,/=,*=,-= ):operator overloading)  العمليات الحسابية على الاوبجيكت
+#include<iostream>
+using namespace std;
+class test
+{
+private:
+    int x=0;
+public:
+    test()
+    {
+        cout<<"enter to  x: ";
+        cin>>x;
+    }
+    void operator +=(int y)
+    {
+            x+=y;   //x=x+y;
+    }
+    void operator -=(int y)
+    {
+            x-=y;   //x=x-y;
+    }
+    void operator *=(int y)
+    {
+            x*=y;   //x=x*y;
+    }
+    void operator /=(int y)
+    {
+            x/=y;   //x=x/y;
+    }
+    void print()
+    {
+        cout<<"x  is = "<<x<<endl;
+    }
+};
+int main()
+{
+test ob1;
+test ob2;
+ob1+=10 ;
+ob1.print();
+ob1-=5 ;
+ob1.print();
+ob2*=3;
+ob2.print();
+ob2/=2 ; //y=12
+ob2.print();
+
+  return 0;
+
+}
+/////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////
