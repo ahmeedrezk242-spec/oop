@@ -1,0 +1,30 @@
+//new constructor
+//different method to write constructor
+#include<iostream>
+using namespace std;
+class test
+{
+private:
+    int x;
+    int y;
+public:
+    /*test()   the first method
+    {
+        x=20;
+        y=10;
+        cout<<"hi said"<<endl;
+    }*/
+    test() : x(20) , y(10)         //the second method 
+    {
+         cout<<"hi said"<<endl;
+    }
+
+
+};
+int main()
+{
+
+    test ob1;
+
+    return 0;
+}
