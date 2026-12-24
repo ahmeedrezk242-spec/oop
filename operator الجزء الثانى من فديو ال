@@ -101,3 +101,103 @@ int main()
     return 0;
 
 }
+
+
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// example 2:-
+//عاوز كلاس فية خاصية الاسم ويجمع الاسمين لل الاتنين اوبجيكت بثلاث طرق مختلفة 
+// operator نفس فكرة الجزء الثانى فى محاضرة ال 
+//class from ,name ,ob1,ob2
+//name of ob1 = "ahmed"
+//name of ob2 = "rezk"
+//ahmed + rezk =ahmed rezk
+//with three methods ثلاث طرق مختلفة
+//////////////////////////////////////////////////////
+//the first method :-  الطريقة الاولى
+/*#include<iostream>
+using namespace std;
+class from
+{
+private:
+    string name;
+public:
+    from()
+    {
+        cout<<"enter to name : ";
+        cin>>name;
+    }
+    void sum(from ob1,from ob2)
+    {
+        cout<<ob1.name + ob2.name<<endl;
+    }
+};
+int main()
+{
+    from ob1;
+     from ob2;
+     ob1.sum(ob1,ob2);
+
+    return 0;
+
+}*/
+///////////////////////////////////////////////////////////
+//the second method:-
+/*#include<iostream>
+using namespace std;
+class from
+{
+private:
+    string name;
+public:
+    from()
+    {
+        cout<<"enter to name : ";
+        cin>>name;
+    }
+    void sum(from ob)
+    {
+        cout<<name+ob.name<<endl;
+    }
+};
+int main()
+{
+    from ob1;
+     from ob2;
+     ob1.sum(ob2);
+
+    return 0;
+
+}*/
+////////////////////////////////////////////////////////////////
+//the third method:-
+#include<iostream>
+using namespace std;
+class from
+{
+private:
+    string name;
+public:
+    from()
+    {
+        cout<<"enter to name : ";
+        cin>>name;
+    }
+    void operator +(from ob)
+    {
+        cout<<name+ob.name<<endl;
+    }
+};
+int main()
+{
+    from ob1;
+     from ob2;
+     ob1+ob2;
+
+    return 0;
+
+}
